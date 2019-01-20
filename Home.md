@@ -1,0 +1,5 @@
+Welcome to the spring-data-dynamodb-example-project wiki!
+
+This project is generated to show how to use [`spring-data-dynamodb`](https://github.com/derjust/spring-data-dynamodb). When I needed to change a NoSQL database from MongoDB to DynamoDB, it was hard to find a working example because AWS DynamoDB SDK had been rapidly updated. The `spring-data-dynamodb` was updated according to the updates of SDK, but a lot of examples were outdated. Someday this project will be outdated also... Anyway, this project will definitely definitely useful for whom trying to applying DynamoDB to their projects.
+
+In addition to above purpose, I was trying to use Github features systemically. [This article](https://www.huskyhoochu.com/issue-based-version-control-101) is useful when you are not accustomed to Github features and have no ideas to use them.
